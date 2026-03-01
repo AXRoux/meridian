@@ -1,0 +1,27 @@
+{
+    "name": "@meridian/api",
+    "version": "1.0.0",
+    "private": true,
+    "scripts": {
+        "start": "bun dist/main.js",
+        "start:dev": "concurrently \"bunx tsc --watch --preserveWatchOutput\" \"sleep 3 && bun --watch dist/main.js\"",
+        "build": "bunx tsc"
+    },
+    "dependencies": {
+        "@mistralai/mistralai": "^1.5.0",
+        "@nestjs/common": "^11.0.0",
+        "@nestjs/core": "^11.0.0",
+        "@nestjs/config": "^4.0.0",
+        "@nestjs/platform-express": "^11.0.0",
+        "reflect-metadata": "^0.2.2",
+        "rxjs": "^7.8.1",
+        "@meridian/shared": "workspace:*"
+    },
+    "devDependencies": {
+        "@nestjs/cli": "^11.0.0",
+        "@nestjs/schematics": "^11.0.9",
+        "@types/express": "^5.0.6",
+        "@types/node": "^22.0.0",
+        "typescript": "^5.7.3"
+    }
+}
