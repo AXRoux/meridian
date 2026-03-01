@@ -19,9 +19,9 @@ You type a decision — *"Should I invest in Palantir?"* or *"Should we migrate 
 
 | Agent | Role | Voice | Model |
 |-------|------|-------|-------|
-| **SABA** 🔵 | Research Agent — finds facts, data, and evidence **for** the decision | George (authoritative male) | `mistral-small-latest` + web search |
-| **Mamba** 🟡 | Counterpoint Agent — finds risks, red flags, and arguments **against** | Lily (elegant British female) | `mistral-small-latest` + web search |
-| **Magistral** 🟢 | Verdict Agent — weighs both sides and delivers a clear **YES / NO / CONDITIONAL** | Adam (calm, decisive male) | `mistral-large-latest` |
+| <img src="apps/web/public/assets/saba.png" height="28"> **SABA** | Research Agent — finds facts, data, and evidence **for** the decision | George (authoritative male) | `mistral-small-latest` + web search |
+| <img src="apps/web/public/assets/mamba.png" height="28"> **Mamba** | Counterpoint Agent — finds risks, red flags, and arguments **against** | Lily (elegant British female) | `mistral-small-latest` + web search |
+| <img src="apps/web/public/assets/magistral.png" height="28"> **Magistral** | Verdict Agent — weighs both sides and delivers a clear **YES / NO / CONDITIONAL** | Adam (calm, decisive male) | `mistral-large-latest` |
 
 Each agent **speaks aloud** with a unique ElevenLabs voice, introduces itself by name, and presents findings in real time via Server-Sent Events. After the verdict, you can **chat directly with any agent** to ask follow-up questions or **challenge the verdict** with new context.
 
