@@ -170,10 +170,6 @@ meridian/
 
 Built for the **Mistral Worldwide Hackathon** (Feb 28 – Mar 1, 2026) — Online Track, "Anything Goes" category.
 
-### Prizes Targeted
-- 🏆 Online Winner
-- 🎤 Best Voice Use Case (ElevenLabs)
-
 ### Mistral API Usage
 | Feature | Mistral Capability |
 |---------|-------------------|
