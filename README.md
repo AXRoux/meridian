@@ -186,6 +186,17 @@ Built for the **Mistral Worldwide Hackathon** (Feb 28 – Mar 1, 2026) — Onlin
 
 ---
 
+## 🙏 Acknowledgments
+
+- [Mistral AI](https://mistral.ai/) — LLM models and web search
+- [ElevenLabs](https://elevenlabs.io/) — Text-to-speech voices
+- [NestJS](https://nestjs.com/) — Backend framework
+- [Vite](https://vite.dev/) + [React](https://react.dev/) — Frontend
+- [OGL](https://github.com/oframe/ogl) — WebGL shader rendering
+- [Bun](https://bun.sh/) — Runtime and package manager
+
+---
+
 ## ⚖️ License
 
 MIT
